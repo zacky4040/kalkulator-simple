@@ -1,0 +1,9 @@
+/* index.css (minimal) */
+/* index.css (minimal) */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: 'Inter', sans-serif;
+}

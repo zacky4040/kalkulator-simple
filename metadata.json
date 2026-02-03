@@ -1,0 +1,5 @@
+{
+  "name": "Modern Full-Stack Style Calculator",
+  "description": "A sleek, responsive calculator application with a simulated backend service and persistent history storage, featuring modern UI/UX principles.",
+  "requestFramePermissions": []
+}
